@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+ENV/
+env/
+
+# R
+.Rhistory
+.RData
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Authentication
+config.yaml
+
+# Database
+*.db
+*.sqlite
+*.sql.backup
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+app.log
+
+# Temporary files
+*.tmp
+*.bak
+.cache/
